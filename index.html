@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مؤسسة تقنية العزل الحديث | TWM · عوازل ومواد بناء في جدة</title>
+<meta name="description" content="مؤسسة تقنية العزل الحديث في جدة: أطقم فوم، إيبوكسي، عزل إسمنتي، تعشيشيات، مواد مطاطية، رولات، ألواح بوليسترين حراري وكل إكسسوارات العزل. Builchem و Sika و Fosroc.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070c18; --bg2:#0c1426; --card:#111b31; --card2:#16223d; --edge:rgba(255,255,255,.08);
+  --txt:#e9eef8; --dim:#9aa8c4;
+  --blue:#1fa9e1; --blue2:#2563eb; --glow:rgba(31,169,225,.35);
+  --amber:#ffb020; --amber2:#ff8a00;
+  --wa:#1fa855;
+  --light:#f3f6fb; --ink:#0b1426; --muted:#5b6782; --line:#e2e7f0;
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{width:min(1200px,100% - 36px);margin-inline:auto}
+section{padding:96px 0;position:relative}
+h1,h2,h3,.display{font-family:'Cairo',system-ui,sans-serif;line-height:1.25;font-weight:800}
+h2{font-size:clamp(1.8rem,3.6vw,2.7rem);margin-bottom:14px;letter-spacing:-.01em}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.9rem;color:var(--blue);margin-bottom:12px}
+.kicker::before{content:"";width:28px;height:2px;background:linear-gradient(90deg,var(--blue),transparent)}
+.lead{color:var(--dim);font-size:1.08rem;max-width:620px}
+.grad{background:linear-gradient(100deg,#5fd0ff 0%,var(--blue) 40%,#6b8cff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.light{background:var(--light);color:var(--ink)}
+.light h2,.light h3{color:var(--ink)}
+.light .lead{color:var(--muted)}
+.head{margin-bottom:46px}
+.center{text-align:center}.center .lead{margin-inline:auto}.center .kicker::before{display:none}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:1rem;border:0;border-radius:14px;padding:14px 24px;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-amber{background:linear-gradient(135deg,var(--amber),var(--amber2));color:#1a1000;box-shadow:0 10px 30px rgba(255,150,0,.3)}
+.btn-amber:hover{box-shadow:0 14px 36px rgba(255,150,0,.45)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px rgba(31,168,85,.3)}
+.btn-glass{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px)}
+.btn-glass:hover{background:rgba(255,255,255,.12)}
+.btn-dark{background:var(--ink);color:#fff}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
+
+/* header */
+.top{background:#050912;border-bottom:1px solid var(--edge);font-size:.86rem;color:var(--dim)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;flex-wrap:wrap}
+.status{display:inline-flex;gap:8px;align-items:center}
+.dot{width:8px;height:8px;border-radius:50%;background:#7a8499}
+.dot.open{background:#2ee07f;box-shadow:0 0 0 4px rgba(46,224,127,.18)}
+.dot.closed{background:#ff6b6b}
+.top b{color:#fff;direction:ltr;unicode-bidi:embed}
+header{position:sticky;top:0;z-index:50;background:rgba(7,12,24,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--edge)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:76px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{width:50px;height:50px;flex:none}
+.logo .t1{font-family:'Cairo',system-ui,sans-serif;font-weight:800;font-size:1.1rem;color:#fff;line-height:1.15;display:block}
+.logo .t2{font-size:.76rem;color:var(--dim);letter-spacing:.04em;display:block}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{color:#cdd6ea;font-weight:500;font-size:.98rem;transition:color .15s}
+nav a:hover{color:#fff}
+.hcta{padding:11px 18px;font-size:.93rem}
+.burger{display:none;background:none;border:0;padding:8px;cursor:pointer}
+.burger svg{width:28px;height:28px;stroke:#fff}
+
+/* hero */
+.hero{padding:0;overflow:hidden;background:
+  radial-gradient(800px 520px at 15% 30%,rgba(37,99,235,.28),transparent 65%),
+  radial-gradient(700px 500px at 90% 0%,rgba(31,169,225,.18),transparent 60%),var(--bg)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--edge) 1px,transparent 1px),linear-gradient(90deg,var(--edge) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 75%);opacity:.6}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:30px;align-items:center;min-height:calc(100vh - 110px);padding:60px 0 90px}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4.1rem);font-weight:900;margin:6px 0 20px;color:#fff}
+.hero p.sub{color:#b7c3dc;font-size:1.15rem;max-width:540px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.pills span{font-size:.82rem;font-weight:700;color:#bfe9fb;background:rgba(31,169,225,.1);border:1px solid rgba(31,169,225,.3);border-radius:999px;padding:4px 12px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin:34px 0 0}
+.stage{position:relative}
+.stage svg{width:100%;height:auto;overflow:visible}
+.layer{opacity:0;transform:translateY(-60px);animation:drop .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes drop{to{opacity:1;transform:none}}
+.lbl{opacity:0;animation:fade .6s ease forwards}
+@keyframes fade{to{opacity:1}}
+.floaty{animation:floaty 6s ease-in-out infinite}
+@keyframes floaty{50%{transform:translateY(-10px)}}
+
+/* stats */
+.stats{background:var(--bg2);border-block:1px solid var(--edge);padding:0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:30px 10px;text-align:center;border-inline-start:1px solid var(--edge)}
+.stat:first-child{border:0}
+.stat b{display:block;font-family:'Cairo',system-ui,sans-serif;font-size:2.4rem;font-weight:900;color:#fff;line-height:1.1}
+.stat b i{font-style:normal;color:var(--blue)}
+.stat span{color:var(--dim);font-size:.93rem}
+
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cat{position:relative;background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--edge);border-radius:var(--r);padding:26px 22px 22px;overflow:hidden;transition:transform .25s,border-color .25s}
+.cat::after{content:"";position:absolute;inset:auto -40% -60% auto;width:220px;height:220px;background:radial-gradient(circle,var(--glow),transparent 70%);opacity:0;transition:opacity .3s}
+.cat:hover{transform:translateY(-5px);border-color:rgba(31,169,225,.45)}
+.cat:hover::after{opacity:1}
+.cat .no{position:absolute;top:16px;inset-inline-end:18px;font-family:'Cairo',system-ui,sans-serif;font-weight:900;font-size:1.9rem;color:rgba(255,255,255,.06)}
+.ic{width:54px;height:54px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(31,169,225,.22),rgba(37,99,235,.12));border:1px solid rgba(31,169,225,.3);margin-bottom:18px}
+.ic svg{width:28px;height:28px;stroke:#7fd6fb;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cat h3{font-size:1.15rem;color:#fff;margin-bottom:6px}
+.cat p{color:var(--dim);font-size:.93rem;margin-bottom:14px;min-height:3.2em}
+.cat a{font-weight:700;color:var(--amber);font-size:.9rem;display:inline-flex;gap:6px;align-items:center}
+
+/* partners */
+.partners{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.partner{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.partner:hover{transform:translateY(-5px);box-shadow:0 24px 50px rgba(11,20,38,.12)}
+.partner .bar{position:absolute;inset:0 0 auto 0;height:5px}
+.partner .wm{font-family:'Cairo',system-ui,sans-serif;font-weight:900;font-size:2rem;direction:ltr;text-align:right;letter-spacing:.02em;margin:6px 0 4px}
+.partner .tag{display:inline-block;font-size:.78rem;font-weight:700;border-radius:999px;padding:3px 12px;margin-bottom:14px}
+.partner p{color:var(--muted);font-size:.96rem}
+.partner ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.partner li{font-size:.82rem;background:var(--light);border:1px solid var(--line);border-radius:8px;padding:3px 10px;color:var(--ink)}
+.marquee{margin-top:46px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;gap:14px;width:max-content;animation:scroll 40s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+@keyframes scroll{to{transform:translateX(50%)}}
+.track span{direction:ltr;font-family:'Cairo',system-ui,sans-serif;font-weight:800;font-size:1.05rem;color:#3a4766;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 22px;white-space:nowrap}
+
+/* products */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.chip{border:1px solid var(--edge);background:var(--card);color:#cdd6ea;border-radius:999px;padding:8px 18px;font-size:.92rem;font-weight:500;cursor:pointer;transition:all .15s}
+.chip:hover{border-color:rgba(31,169,225,.5)}
+.chip.on{background:var(--blue);border-color:var(--blue);color:#04121c;font-weight:700}
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:18px}
+.prod{background:var(--card);border:1px solid var(--edge);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.prod:hover{transform:translateY(-5px);border-color:rgba(31,169,225,.4)}
+.art{aspect-ratio:5/4;background:radial-gradient(circle at 50% 45%,rgba(31,169,225,.25),transparent 62%),linear-gradient(160deg,#16223d,#0b1324);display:grid;place-items:center;position:relative}
+.art svg{width:76%;transition:transform .4s}
+.prod:hover .art svg{transform:scale(1.06) rotate(-1deg)}
+.art .badge{position:absolute;top:12px;inset-inline-start:12px;font-size:.75rem;font-weight:700;color:#04121c;background:var(--amber);border-radius:8px;padding:2px 10px}
+.prod .b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.prod .m{display:flex;justify-content:space-between;gap:10px;font-size:.8rem}
+.prod .m .c{color:var(--blue);font-weight:700}
+.prod .m .br{color:var(--dim);direction:ltr}
+.prod h3{font-size:1.12rem;color:#fff}
+.prod p{color:var(--dim);font-size:.92rem;flex:1}
+.prod .btn{margin-top:10px;padding:11px;font-size:.93rem}
+
+/* why us */
+.why{display:grid;grid-template-columns:1fr 1.4fr;gap:50px;align-items:center}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.feat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;transition:transform .25s,box-shadow .25s}
+.feat:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(11,20,38,.08)}
+.feat .ic{background:rgba(31,169,225,.1);border-color:rgba(31,169,225,.25)}
+.feat .ic svg{stroke:var(--blue)}
+.feat h3{font-size:1.1rem;margin-bottom:4px}
+.feat p{color:var(--muted);font-size:.93rem}
+.meet{display:flex;gap:16px;align-items:center;background:var(--ink);color:#fff;border-radius:20px;padding:18px 20px;margin-top:26px}
+.meet .mz{width:64px;height:64px;flex:none}
+.meet b{display:block;font-family:'Cairo',system-ui,sans-serif}
+.meet span{color:#b7c3dc;font-size:.9rem}
+.meet .btn{margin-inline-start:auto;padding:10px 16px;font-size:.9rem}
+
+/* guide */
+.guide{display:grid;grid-template-columns:.95fr 1.05fr;gap:26px;align-items:start}
+.probs{display:grid;gap:10px}
+.prob{display:flex;gap:14px;align-items:center;text-align:right;background:var(--card);border:1px solid var(--edge);border-radius:15px;padding:13px 16px;color:#dbe3f3;font-size:1rem;font-weight:500;cursor:pointer;transition:all .15s}
+.prob .ic{width:42px;height:42px;margin:0;border-radius:12px;flex:none}
+.prob .ic svg{width:22px;height:22px}
+.prob:hover{border-color:rgba(31,169,225,.5)}
+.prob.on{background:linear-gradient(135deg,var(--blue2),var(--blue));border-color:transparent;color:#fff}
+.prob.on .ic{background:rgba(255,255,255,.15);border-color:transparent}
+.prob.on .ic svg{stroke:#fff}
+.ans{background:linear-gradient(170deg,var(--card2),var(--card));border:1px solid var(--edge);border-radius:24px;padding:30px;position:sticky;top:100px}
+.ans .who{display:flex;gap:12px;align-items:center;margin-bottom:18px}
+.ans .who .mz{width:54px;height:54px;flex:none}
+.ans .who b{display:block;color:#fff;font-size:.98rem}
+.ans .who span{font-size:.82rem;color:var(--dim)}
+.ans .say{background:rgba(255,255,255,.05);border:1px solid var(--edge);border-radius:4px 18px 18px 18px;padding:16px 18px;color:#dbe3f3}
+.ans h3{color:#fff;font-size:1.45rem;margin:22px 0 10px}
+.ans ul{list-style:none;display:grid;gap:8px}
+.ans li{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.04);border-radius:12px;padding:10px 14px;color:#dbe3f3}
+.ans li::before{content:"";flex:none;width:8px;height:8px;border-radius:2px;background:var(--amber);margin-top:10px;transform:rotate(45deg)}
+.ans .btn{margin-top:22px}
+.ans .hint{font-size:.82rem;color:var(--dim);margin-top:14px}
+
+/* quote */
+.qgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:46px;align-items:start}
+.perks{display:grid;gap:18px;margin-top:28px}
+.perk{display:flex;gap:14px}
+.perk .ic{margin:0;flex:none;width:46px;height:46px;background:rgba(31,169,225,.1);border-color:rgba(31,169,225,.25)}
+.perk .ic svg{stroke:var(--blue)}
+.perk b{display:block;color:var(--ink)}
+.perk span{color:var(--muted);font-size:.94rem}
+form{background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:0 30px 60px rgba(11,20,38,.08);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{display:grid;gap:6px}.f.full{grid-column:1/-1}
+label{font-weight:700;font-size:.9rem;color:var(--ink)}
+input,select,textarea{font-family:inherit;font-size:1rem;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;background:#f8fafd;color:var(--ink);width:100%;transition:border-color .15s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);background:#fff}
+textarea{min-height:110px;resize:vertical}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{font-weight:500;border:1.5px solid var(--line);border-radius:11px;padding:8px 14px;cursor:pointer;font-size:.93rem}
+.seg input{display:none}
+.seg label:has(input:checked){border-color:var(--blue);background:rgba(31,169,225,.08);color:#0b6f98}
+form .btn{grid-column:1/-1;padding:16px;font-size:1.05rem}
+.err{color:#c0392b;font-size:.85rem;display:none}.err.show{display:block}
+.res{grid-column:1/-1;display:none;background:#eef8fd;border:1px solid #cdeaf8;border-radius:16px;padding:18px}
+.res.show{display:block}
+.res .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:.8fr 1.1fr 1.1fr;gap:18px}
+.score{border-radius:22px;padding:30px;text-align:center;display:grid;place-content:center;gap:4px;background:linear-gradient(135deg,var(--blue2),var(--blue));color:#fff}
+.score b{font-family:'Cairo',system-ui,sans-serif;font-size:4rem;font-weight:900;line-height:1}
+.stars{color:var(--amber);letter-spacing:3px}
+.score .stars{color:#ffd166}
+.score span{opacity:.85;font-size:.92rem}
+.rev{background:var(--card);border:1px solid var(--edge);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.rev p{color:#dbe3f3;flex:1;font-size:1.02rem}
+.rev .w{color:var(--dim);font-size:.86rem}.rev .w b{color:#fff}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.box{background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px}
+.hours{width:100%;border-collapse:collapse;margin-top:10px}
+.hours td{padding:9px 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:left;color:var(--muted)}
+.hours tr.today td{font-weight:800;color:var(--ink)}
+.hours tr.today td:last-child{color:var(--blue)}
+.phone{display:flex;gap:12px;align-items:center;margin-top:22px;font-weight:700;color:var(--ink)}
+.phone b{direction:ltr;unicode-bidi:embed;white-space:nowrap}
+.mapc{border-radius:24px;overflow:hidden;position:relative;background:var(--ink);color:#fff;padding:30px;min-height:360px;display:flex;flex-direction:column;justify-content:flex-end}
+.mapc > svg{position:absolute;inset:0;width:100%;height:100%}
+.mapc > *:not(svg){position:relative}
+.mapc h3{color:#fff;font-size:1.35rem}
+.mapc p{color:#b7c3dc}
+.mapc .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.pin{position:absolute!important;top:34%;left:58%;transform:translate(-50%,-50%)}
+.pin span{display:block;width:22px;height:22px;border-radius:50%;background:var(--amber);border:4px solid #fff;box-shadow:0 0 0 0 rgba(255,176,32,.6);animation:pulse 2s infinite}
+@keyframes pulse{to{box-shadow:0 0 0 26px rgba(255,176,32,0)}}
+
+/* footer */
+footer{background:#050912;border-top:1px solid var(--edge);padding:44px 0 120px;color:var(--dim);font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+
+/* assistant */
+.asst{position:fixed;bottom:22px;inset-inline-start:22px;z-index:70;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.av{position:relative;width:72px;height:72px;border-radius:50%;border:0;padding:0;cursor:pointer;background:none}
+.av .mz{width:100%;height:100%;border-radius:50%;box-shadow:0 12px 30px rgba(0,0,0,.45);overflow:visible}
+.av .n1{position:absolute;top:-2px;inset-inline-end:-2px;min-width:22px;height:22px;border-radius:11px;background:#ff3b30;color:#fff;font-size:.78rem;font-weight:700;display:grid;place-items:center;border:2px solid #fff;z-index:2;animation:bump 2.4s ease-in-out infinite}
+@keyframes bump{0%,80%,100%{transform:scale(1)}88%{transform:scale(1.25)}}
+.mz .blink{animation:blink 4s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.mz .wave{transform-box:fill-box;transform-origin:20% 90%;animation:wave 2.6s ease-in-out infinite}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}68%{transform:rotate(-22deg)}76%{transform:rotate(14deg)}84%{transform:rotate(-18deg)}92%{transform:rotate(8deg)}}
+.av::before{content:"";position:absolute;inset:-5px;border-radius:50%;background:conic-gradient(var(--blue),var(--amber),var(--blue));z-index:-1;animation:spin 6s linear infinite}
+.av .on{display:none}
+.bub{max-width:300px;background:#fff;color:var(--ink);border-radius:18px 18px 18px 4px;padding:14px 16px 14px 34px;box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:.95rem;position:relative;opacity:0;transform:translateY(10px) scale(.96);transform-origin:bottom right;transition:all .35s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.bub.show{opacity:1;transform:none;pointer-events:auto}
+.bub b{display:block;font-size:.8rem;color:var(--blue);margin-bottom:2px}
+.bub .x{position:absolute;top:8px;left:10px;border:0;background:none;color:#98a2b3;font-size:1.1rem;cursor:pointer;line-height:1}
+.panel{width:310px;background:#fff;color:var(--ink);border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.45);overflow:hidden;display:none}
+.panel.show{display:block;animation:pop .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96)}}
+.panel .ph{background:linear-gradient(135deg,var(--ink),#1a2a52);color:#fff;padding:18px;display:flex;gap:12px;align-items:center}
+.panel .ph .mz{width:52px;height:52px;flex:none}
+.panel .ph b{display:block}.panel .ph span{font-size:.8rem;color:#b7c3dc}
+.panel .pb{padding:16px;display:grid;gap:8px}
+.panel .msg{background:var(--light);border-radius:4px 16px 16px 16px;padding:12px 14px;font-size:.94rem;margin-bottom:6px}
+.qa{display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-weight:700;font-size:.93rem;cursor:pointer;background:#fff;color:var(--ink);text-align:right;width:100%}
+.qa:hover{border-color:var(--blue);color:#0b6f98}
+.qa svg{width:20px;height:20px;flex:none}
+
+/* responsive */
+@media (max-width:1020px){
+  .why{grid-template-columns:1fr}
+  .cats{grid-template-columns:repeat(2,1fr)}
+  .partners{grid-template-columns:1fr}
+  .hero .wrap{grid-template-columns:1fr;min-height:0;padding:40px 0 70px}
+  .stage{max-width:560px;margin-inline:auto;width:100%}
+  .guide,.qgrid,.visit{grid-template-columns:1fr}
+  .ans{position:static}
+  .revs{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  nav{position:fixed;inset:76px 0 auto 0;background:#0a1122;border-bottom:1px solid var(--edge);display:none;padding:10px 18px 20px}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:2px}
+  nav a{display:block;padding:11px 4px}
+  .burger{display:block}
+  .hcta{display:none}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(3){border:0}
+  .stat{border-bottom:1px solid var(--edge)}
+}
+@media (max-width:560px){
+  section{padding:70px 0}
+  .cats{grid-template-columns:1fr 1fr;gap:10px}
+  .cat{padding:18px 14px}
+  .cat p{font-size:.85rem}
+  .cat .no{display:none}
+  form{grid-template-columns:1fr;padding:20px}
+  .feats{grid-template-columns:1fr}
+  .meet{flex-wrap:wrap}.meet .btn{margin:0;width:100%}
+  .logo .t2{display:none}
+  .logo .t1{font-size:.98rem}
+  .top .hs{display:none}
+  .av{width:62px;height:62px}
+  .bub{max-width:250px;font-size:.9rem}
+  .panel{width:calc(100vw - 44px)}
+  .stat b{font-size:2rem}
+}
+
+.legend{display:none;list-style:none;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:4px}
+.legend li{font-size:.8rem;color:#cdd6ea;background:rgba(17,27,49,.9);border:1px solid rgba(31,169,225,.35);border-radius:8px;padding:3px 10px}
+.legend b{color:var(--blue);font-family:'Cairo',system-ui,sans-serif;margin-inline-end:4px}
+@media (max-width:640px){.lbl{display:none}.legend{display:flex}#layers{margin-top:-10px}}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.rv,.layer,.lbl{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.05c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.24-3.27-.68-2.77-1.09-4.52-3.92-4.65-4.1-.13-.18-1.1-1.47-1.1-2.8s.7-1.99.95-2.26c.24-.27.53-.34.71-.34l.51.01c.16.01.38-.06.6.46.24.55.79 1.89.86 2.03.07.14.11.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.89 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.22.61-.13.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.34z"/></symbol>
+  <symbol id="logo" viewBox="0 0 64 64">
+    <defs>
+      <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fd0ff"/><stop offset="1" stop-color="#1f7fe0"/></linearGradient>
+      <linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1fa9e1"/><stop offset="1" stop-color="#1747b8"/></linearGradient>
+    </defs>
+    <path d="M32 6 56 19 32 32 8 19z" fill="url(#lg1)"/>
+    <path d="M8 19v6l24 13V32z" fill="#1680c4"/><path d="M56 19v6L32 38V32z" fill="#0f5fa6"/>
+    <path d="M8 31 32 44 56 31" fill="none" stroke="url(#lg2)" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M8 43 32 56 56 43" fill="none" stroke="url(#lg2)" stroke-width="5" stroke-linejoin="round" opacity=".75"/>
+  </symbol>
+</defs></svg>
+
+<div class="top"><div class="wrap">
+  <span class="status"><i class="dot" id="dot"></i><span id="st">جدة · حي البوادي</span></span>
+  <span><span class="hs">للطلبات: </span><a href="tel:+966532625207"><b>+966 53 262 5207</b></a></span>
+</div></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#top" aria-label="مؤسسة تقنية العزل الحديث">
+    <svg><use href="#logo"/></svg>
+    <span><span class="t1">مؤسسة تقنية العزل الحديث</span><span class="t2">TWM · INSULATION MATERIALS · JEDDAH</span></span>
+  </a>
+  <nav id="nav"><ul>
+    <li><a href="#cats">الأقسام</a></li>
+    <li><a href="#products">المنتجات</a></li>
+    <li><a href="#partners">الشركاء</a></li>
+    <li><a href="#guide">دليل العزل</a></li>
+    <li><a href="#visit">موقعنا</a></li>
+  </ul></nav>
+  <a class="btn btn-amber hcta" href="#quote">اطلب عرض سعر</a>
+  <button class="burger" id="burger" aria-label="القائمة"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+
+<main id="top">
+<section class="hero" data-say="hero">
+  <div class="wrap">
+    <div>
+      <div class="pills rv"><span>عزل مائي</span><span>عزل حراري</span><span>إيبوكسي</span><span>إصلاح خرسانة</span></div>
+      <h1 class="rv d1">نعزل مشروعك<br><span class="grad">طبقة بطبقة</span><br>من الأساس للسطح</h1>
+      <p class="sub rv d2">كل مواد العزل وكيماويات البناء في مكان واحد بجدة: أطقم فوم، رولات، ألواح بوليسترين، مواد مطاطية وإسمنتية وإيبوكسي، من Builchem و Sika و Fosroc وأكثر من 25 علامة.</p>
+      <div class="cta-row rv d3">
+        <a class="btn btn-amber" href="#quote">اطلب عرض سعر</a>
+        <a class="btn btn-glass wa" data-m="السلام عليكم، أرغب بالاستفسار عن مواد العزل لديكم." href="#"><svg><use href="#wa"/></svg>واتساب مباشر</a>
+      </div>
+    </div>
+    <div class="stage">
+      <svg viewBox="0 0 620 560" id="layers" aria-label="مقطع طبقات عزل السطح"></svg>
+      <ul class="legend"><li><b>01</b>طلاء مطاطي عاكس</li><li><b>02</b>خرسانة رغوية</li><li><b>03</b>ألواح بوليسترين</li><li><b>04</b>رولات عزل مائي</li><li><b>05</b>سقف خرسانة</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="أرقام">
+  <div class="wrap">
+    <div class="stat"><b><i>+</i><span class="cnt" data-to="25">0</span></b><span>علامة تجارية</span></div>
+    <div class="stat"><b><span class="cnt" data-to="8">0</span></b><span>أقسام متخصصة</span></div>
+    <div class="stat"><b><span class="cnt" data-to="4.6" data-dec="1">0</span><i>★</i></b><span>تقييم عملائنا على جوجل</span></div>
+    <div class="stat"><b><span class="cnt" data-to="7">0</span><i>/7</i></b><span>أيام بالأسبوع</span></div>
+  </div>
+</section>
+
+<section id="cats" data-say="cats">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker rv">أقسامنا</span>
+      <h2 class="rv d1">كل اللي يحتاجه <span class="grad">موقع العمل</span></h2>
+      <p class="lead rv d2">ثمانية أقسام تغطي العزل والمعالجة من أول صبّة لآخر طبقة، بكميات للمشاريع الكبيرة وللبيوت.</p>
+    </div>
+    <div class="cats" id="catGrid"></div>
+  </div>
+</section>
+
+<section id="partners" class="light" data-say="partners">
+  <div class="wrap">
+    <div class="head center">
+      <span class="kicker rv">شركاؤنا الرئيسيون</span>
+      <h2 class="rv d1">نشتغل مع الأقوى في السوق</h2>
+      <p class="lead rv d2">أكثر العلامات طلباً عندنا، ومعها تشكيلة واسعة من مصنّعي كيماويات البناء المحليين والعالميين.</p>
+    </div>
+    <div class="partners">
+      <div class="partner rv"><div class="bar" style="background:linear-gradient(90deg,#ff7a1a,#3c4657)"></div><div class="wm" style="color:#3c4657">BUIL<span style="color:#ff7a1a">CHEM</span></div><span class="tag" style="background:#fff1e6;color:#c25500">بيل كيم · صناعة سعودية</span><p>كيماويات بناء متكاملة: عزل مائي، طلاءات حماية، إصلاح خرسانة، لاصق بلاط وترويبات.</p><ul><li>Roof Chem-800</li><li>عزل مائي</li><li>طلاءات حماية</li><li>أرضيات صناعية</li></ul></div>
+      <div class="partner rv d1"><div class="bar" style="background:linear-gradient(90deg,#e30613,#ffcc00)"></div><div class="wm" style="color:#e30613">Sika</div><span class="tag" style="background:#fff0f0;color:#b3000c">سيكا · علامة عالمية</span><p>من أشهر الأسماء عالمياً في كيماويات البناء والعزل ومانعات التسرب وإضافات الخرسانة.</p><ul><li>عزل مائي</li><li>مانعات تسرب</li><li>إيبوكسي</li><li>إضافات خرسانة</li></ul></div>
+      <div class="partner rv d2"><div class="bar" style="background:linear-gradient(90deg,#d71920,#1d1d1b)"></div><div class="wm" style="color:#1d1d1b">FOS<span style="color:#d71920">ROC</span></div><span class="tag" style="background:#f4f4f4;color:#333">فوسروك · حلول إنشائية</span><p>حلول متخصصة لإصلاح وحماية الخرسانة، والعزل، ومانعات تسرب الفواصل.</p><ul><li>Nitoseal PU40</li><li>إصلاح خرسانة</li><li>عزل</li><li>مونة وترويبات</li></ul></div>
+    </div>
+    <div class="marquee rv"><div class="track" id="track"></div></div>
+  </div>
+</section>
+
+<section id="products" data-say="products">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker rv">من رفوف المعرض</span>
+      <h2 class="rv d1">منتجات <span class="grad">مختارة</span></h2>
+      <p class="lead rv d2">الأسعار حسب الكمية والمشروع. اختر المنتج واطلب سعره، ويرد عليك فريقنا مباشرة.</p>
+    </div>
+    <div class="filters rv" id="filters"></div>
+    <div class="prods" id="prods"></div>
+  </div>
+</section>
+
+<section id="why" class="light" data-say="why">
+  <div class="wrap why">
+    <div>
+      <span class="kicker rv">ليش تختارنا</span>
+      <h2 class="rv d1">نبيعك المادة الصح،<br>مو بس المادة</h2>
+      <p class="lead rv d2">العزل الصح ما يبان أول يوم، يبان بعد سنين. عشان كذا نحرص إن كل عميل يطلع من عندنا وهو عارف وش يناسب مشروعه وكيف يطبّقه.</p>
+      <div class="meet rv d3"><span class="mz-slot" data-wave="0"></span><div><b>تعرّف على مُعين</b><span>مساعد TWM، يدلّك على الحل المناسب بخطوات بسيطة</span></div><button class="btn btn-amber" type="button" data-open-asst>اسأل مُعين</button></div>
+    </div>
+    <div class="feats">
+      <div class="feat rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></div><h3>مشورة فنية قبل الشراء</h3><p>نسمع مشكلتك ونقترح المادة المناسبة لها.</p></div>
+      <div class="feat rv d1"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h4"/></svg></div><h3>حساب الكميات</h3><p>نحسب معك الكمية حسب مساحة مشروعك عشان ما تزيد ولا تنقص.</p></div>
+      <div class="feat rv d2"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>منتجات أصلية</h3><p>من Builchem و Sika و Fosroc وشركات موثوقة في السوق.</p></div>
+      <div class="feat rv d3"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>نفتح من 6 الصبح</h3><p>طول أيام الأسبوع، عشان نلحق على بداية دوام الموقع.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="guide" data-say="guide">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker rv">دليل العزل</span>
+      <h2 class="rv d1">وش المشكلة اللي <span class="grad">تواجهها؟</span></h2>
+      <p class="lead rv d2">اختر حالتك، ونقترح لك نوع الحل والمواد المناسبة، وبعدها ترسل التفاصيل بضغطة.</p>
+    </div>
+    <div class="guide">
+      <div class="probs rv" id="probs"></div>
+      <div class="ans rv d1" id="ans" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="quote" class="light" data-say="quote">
+  <div class="wrap qgrid">
+    <div>
+      <span class="kicker rv">عرض سعر</span>
+      <h2 class="rv d1">اطلب عرض سعر خلال دقيقة</h2>
+      <p class="lead rv d2">عبّي البيانات، ونجهّز لك رسالة واتساب مرتبة توصل مباشرة للمعرض.</p>
+      <div class="perks rv d2">
+        <div class="perk"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></div><div><b>كميات للمشاريع</b><span>أسعار خاصة للمقاولين والطلبات الكبيرة.</span></div></div>
+        <div class="perk"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><div><b>منتجات أصلية</b><span>من الوكلاء والمصانع المعتمدة.</span></div></div>
+        <div class="perk"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></div><div><b>مشورة فنية مجانية</b><span>نحدد معك المادة والكمية المناسبة.</span></div></div>
+      </div>
+    </div>
+    <form id="qf" novalidate class="rv d1">
+      <div class="f"><label for="qn">الاسم</label><input id="qn" autocomplete="name" placeholder="مثال: أبو محمد"></div>
+      <div class="f"><label for="qp">رقم الجوال</label><input id="qp" inputmode="tel" autocomplete="tel" placeholder="05xxxxxxxx" dir="ltr" style="text-align:right"></div>
+      <div class="f full"><label>أنا</label><div class="seg" id="qt">
+        <label><input type="radio" name="t" value="مقاول" checked>مقاول</label>
+        <label><input type="radio" name="t" value="صاحب مشروع / بيت">صاحب مشروع / بيت</label>
+        <label><input type="radio" name="t" value="شركة / مؤسسة">شركة / مؤسسة</label>
+      </div></div>
+      <div class="f"><label for="qc">القسم</label><select id="qc"></select></div>
+      <div class="f"><label for="qa">المساحة التقريبية (م²)</label><input id="qa" inputmode="numeric" placeholder="اختياري"></div>
+      <div class="f full"><label for="qd">المنتجات والكميات</label><textarea id="qd" placeholder="مثال: Roof Chem-800 عدد 10 جالون + ألواح بوليسترين 5 سم لمساحة 200 م². أو اكتب وصف المشكلة ونقترح عليك."></textarea><span class="err" id="qe">اكتب اسمك وتفاصيل الطلب قبل الإرسال.</span></div>
+      <button class="btn btn-wa" type="submit"><svg><use href="#wa"/></svg>جهّز الطلب وأرسله على واتساب</button>
+      <div class="res" id="qr"><b>طلبك جاهز ✔</b><div style="color:var(--muted);font-size:.92rem">اضغط الزر لفتح واتساب والرسالة مكتوبة، ثم اضغط إرسال.</div>
+        <div class="row"><a class="btn btn-wa" id="qo" href="#" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>افتح واتساب</a><button class="btn btn-dark" type="button" id="qy">نسخ نص الطلب</button></div></div>
+    </form>
+  </div>
+</section>
+
+<section id="reviews" data-say="reviews">
+  <div class="wrap">
+    <div class="head"><span class="kicker rv">آراء العملاء</span><h2 class="rv d1">وش يقولون عنّا</h2></div>
+    <div class="revs">
+      <div class="score rv"><b>4.6</b><div class="stars">★★★★★</div><span>تقييم عملائنا على خرائط جوجل</span></div>
+      <div class="rev rv d1"><div class="stars">★★★★★</div><p dir="ltr" style="text-align:left">"Best for building chemicals and waterproofing membranes, concrete repair and coating chemicals."</p><div class="w"><b>abid ali</b> · Maya International Co. · Google</div></div>
+      <div class="rev rv d2"><div class="stars">★★★★☆</div><p>"عندهم انواع كثير من العوازل الاسمنتيه والايبوكسي ومعالجة التشققات وعوازل الرولات الكبيره. تعاملهم طيب واخلاقهم جميله…"</p><div class="w"><b>Eng. Abdullah</b> · Google</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="light" data-say="visit">
+  <div class="wrap">
+    <div class="head"><span class="kicker rv">زورونا</span><h2 class="rv d1">المعرض وأوقات العمل</h2></div>
+    <div class="visit">
+      <div class="box rv">
+        <h3>أوقات العمل</h3>
+        <table class="hours" id="hours"></table>
+        <a class="phone" href="tel:+966532625207"><span class="ic" style="margin:0;width:44px;height:44px;background:rgba(31,169,225,.1)"><svg viewBox="0 0 24 24" style="stroke:var(--blue)"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span>اتصال وواتساب: <b>+966 53 262 5207</b></span></a>
+      </div>
+      <div class="mapc rv d1">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="300" fill="#0b1426"/>
+          <g stroke="#1a2a4a" stroke-width="1.2" fill="none"><path d="M0 40h400M0 90h400M0 140h400M0 190h400M0 240h400M40 0v300M100 0v300M160 0v300M280 0v300M340 0v300"/></g>
+          <g stroke="#22365e" stroke-width="5" fill="none"><path d="M0 60 400 25"/><path d="M0 210 400 175"/></g>
+          <path d="M195 -10 250 310" stroke="#1fa9e1" stroke-width="10" opacity=".55"/>
+          <text x="262" y="280" fill="#4f6aa0" font-size="11" font-family="Tajawal">طريق الملك فهد</text>
+        </svg>
+        <div class="pin"><span></span></div>
+        <h3>طريق الملك فهد، حي البوادي</h3>
+        <p>جدة 22235، المملكة العربية السعودية</p>
+        <div class="row">
+          <a class="btn btn-amber" href="https://maps.app.goo.gl/Bu3TX63kcPJi4XQh7" target="_blank" rel="noopener">افتح على خرائط جوجل</a>
+          <a class="btn btn-glass wa" data-m="السلام عليكم، ممكن ترسلون لي موقع المعرض؟" href="#">أرسل لي الموقع</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="logo"><svg><use href="#logo"/></svg><span><span class="t1">مؤسسة تقنية العزل الحديث</span><span class="t2">TWM · جدة، المملكة العربية السعودية</span></span></div>
+  <span>© <span id="yr"></span> جميع الحقوق محفوظة</span>
+</div></footer>
+
+<!-- assistant -->
+<div class="asst" id="asst">
+  <div class="panel" id="panel" role="dialog" aria-label="مُعين، مساعد TWM">
+    <div class="ph"><span class="mz-slot" data-wave="0"></span><div><b>مُعين</b><span>مساعد مؤسسة تقنية العزل الحديث</span></div></div>
+    <div class="pb">
+      <div class="msg">حيّاك الله! أنا مُعين 👷 وش أقدر أساعدك فيه؟</div>
+      <button class="qa" data-go="#guide"><svg viewBox="0 0 24 24" fill="none" stroke="#1fa9e1" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>ساعدني أختار العازل المناسب</button>
+      <button class="qa" data-go="#quote"><svg viewBox="0 0 24 24" fill="none" stroke="#ff8a00" stroke-width="2"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg>أبي عرض سعر</button>
+      <a class="qa wa" data-m="السلام عليكم، عندي استفسار:" href="#" style="color:#178a45"><svg><use href="#wa"/></svg>كلّمني على واتساب</a>
+      <a class="qa" href="tel:+966532625207"><svg viewBox="0 0 24 24" fill="none" stroke="#132447" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>اتصال: <span dir="ltr">053 262 5207</span></a>
+    </div>
+  </div>
+  <div class="bub" id="bub"><button class="x" id="bx" aria-label="إغلاق">×</button><b>مُعين · مساعد TWM</b><span id="bt"></span></div>
+  <button class="av" id="av" aria-label="افتح مساعد TWM"><span class="mz-slot" data-wave="1"></span><span class="n1" id="n1">1</span></button>
+</div>
+
+<script>
+const WA='966532625207', waUrl=m=>'https://wa.me/'+WA+'?text='+encodeURIComponent(m);
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
+
+/* ---------- hero layers ---------- */
+(function(){
+  const cx=400,a=175,b=88;
+  const L=[ // bottom -> top
+    {n:'سقف خرسانة',y:400,t:40,c:['#5d6880','#465068','#3a4359'],tex:'dots'},
+    {n:'رولات عزل مائي',y:325,t:12,c:['#262c3b','#1b2030','#141824'],tex:'stripe'},
+    {n:'ألواح بوليسترين حراري',y:250,t:30,c:['#f4f7fb','#d9e1ec','#c3cedd'],tex:'grid'},
+    {n:'خرسانة رغوية',y:175,t:22,c:['#cbd3e0','#a9b3c5','#949fb3'],tex:'foam'},
+    {n:'طلاء مطاطي عاكس',y:100,t:8,c:['#e9f6fd','#9fd3ef','#7fbfe3'],tex:'shine'}
+  ];
+  const P=p=>p.map(q=>q.join(',')).join(' ');
+  let s=`<defs>
+    <radialGradient id="hg" cx="50%" cy="60%" r="50%"><stop offset="0" stop-color="#1fa9e1" stop-opacity=".35"/><stop offset="1" stop-color="#1fa9e1" stop-opacity="0"/></radialGradient>
+    <pattern id="p-dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#8590a8" opacity=".5"/><circle cx="10" cy="9" r="1" fill="#2c3448" opacity=".6"/></pattern>
+    <pattern id="p-foam" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#fff" opacity=".35"/><circle cx="10" cy="9" r="1.4" fill="#7c879c" opacity=".35"/></pattern>
+    <pattern id="p-grid" width="44" height="22" patternUnits="userSpaceOnUse" patternTransform="skewX(-63)"><path d="M0 0H44M0 0V22" stroke="#b9c6d8" stroke-width="1.4"/></pattern>
+  </defs>
+  <ellipse cx="${cx}" cy="470" rx="260" ry="90" fill="url(#hg)"/>
+  <ellipse cx="${cx}" cy="${400+b+48}" rx="${a+10}" ry="22" fill="#000" opacity=".35"/>`;
+  L.forEach((l,i)=>{
+    const y=l.y,t=l.t;
+    const top=[[cx,y-b],[cx+a,y],[cx,y+b],[cx-a,y]];
+    const lf=[[cx-a,y],[cx,y+b],[cx,y+b+t],[cx-a,y+t]];
+    const rt=[[cx,y+b],[cx+a,y],[cx+a,y+t],[cx,y+b+t]];
+    let tex='';
+    if(l.tex==='dots') tex=`<polygon points="${P(top)}" fill="url(#p-dots)"/>`;
+    if(l.tex==='foam') tex=`<polygon points="${P(top)}" fill="url(#p-foam)"/>`;
+    if(l.tex==='grid') tex=`<polygon points="${P(top)}" fill="url(#p-grid)" opacity=".8"/>`;
+    if(l.tex==='stripe') tex=`<path d="M${cx-a*.5} ${y-b*.5} L${cx+a*.5} ${y+b*.5}" stroke="#1fa9e1" stroke-width="3" opacity=".8"/><path d="M${cx-a*.25} ${y-b*.75} L${cx+a*.75} ${y+b*.25}" stroke="#1fa9e1" stroke-width="1.5" opacity=".4"/><path d="M${cx-a*.75} ${y-b*.25} L${cx+a*.25} ${y+b*.75}" stroke="#1fa9e1" stroke-width="1.5" opacity=".4"/>`;
+    if(l.tex==='shine') tex=`<polygon points="${P([[cx,y-b],[cx+a*.35,y-b*.65],[cx-a*.3,y+b*.7],[cx-a*.65,y+b*.35]])}" fill="#fff" opacity=".55"/>`;
+    const d=(4-i)*0.18+0.2;
+    const ly=y+t/2, lx=cx-a;
+    s+=`<g class="layer" style="animation-delay:${(i*0.16+0.2).toFixed(2)}s">
+      <polygon points="${P(lf)}" fill="${l.c[1]}"/><polygon points="${P(rt)}" fill="${l.c[2]}"/>
+      <polygon points="${P(top)}" fill="${l.c[0]}"/>${tex}
+      <polygon points="${P(top)}" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="1"/>
+    </g>
+    <g class="lbl" style="animation-delay:${(i*0.16+1.1).toFixed(2)}s">
+      <path d="M${lx-6} ${ly} H${lx-46}" stroke="#1fa9e1" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <circle cx="${lx-4}" cy="${ly}" r="3.5" fill="#1fa9e1"/>
+      <rect x="${lx-52-170}" y="${ly-17}" width="170" height="34" rx="9" fill="rgba(17,27,49,.92)" stroke="rgba(31,169,225,.4)"/>
+      <text x="${lx-60}" y="${ly+5}" fill="#e9eef8" font-family="Tajawal" font-weight="700" font-size="15" text-anchor="start" direction="rtl">${l.n}</text>
+      <text x="${lx-210}" y="${ly+5}" fill="#1fa9e1" font-family="Cairo" font-weight="900" font-size="13">0${5-i}</text>
+    </g>`;
+  });
+  const g=$('#layers'); g.innerHTML=`<g class="floaty">${s}</g>`;
+})();
+
+/* ---------- data ---------- */
+const IC={
+  foam:'<path d="M5 20V9a3 3 0 0 1 6 0v11"/><path d="M5 13h6"/><path d="M13 20V7a3 3 0 0 1 6 0v13"/><path d="M13 12h6"/><path d="M3 20h18"/>',
+  epoxy:'<path d="M7 3h10l-1 5H8z"/><path d="M8 8c-2 3-3 5-3 7a7 7 0 0 0 14 0c0-2-1-4-3-7"/><path d="M9 15h6"/>',
+  cement:'<path d="M5 7 12 3l7 4v10l-7 4-7-4z"/><path d="M5 7l7 4 7-4M12 11v10"/>',
+  patch:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4l-1 5 3 2-2 5 2 4"/><path d="M14 9h4M14 13h4"/>',
+  rubber:'<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/>',
+  roll:'<ellipse cx="17" cy="9" rx="3" ry="5"/><path d="M17 4H7a3 5 0 0 0 0 10h10"/><path d="M7 14 3 20h14"/>',
+  board:'<path d="M3 9 12 5l9 4-9 4z"/><path d="M3 13l9 4 9-4"/><path d="M3 17l9 4 9-4"/>',
+  tools:'<path d="M15 12 6.5 20.5a2.1 2.1 0 0 1-3-3L12 9"/><path d="M17.6 15 22 10.6 13.4 2 9 6.4z"/>',
+  heat:'<path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/><path d="M12 9v7"/>',
+  bath:'<path d="M4 12h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M6 12V5a2 2 0 0 1 4 0"/>',
+  window:'<rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3v18M4 12h16"/>',
+  base:'<path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/>',
+  floor:'<path d="M3 15 12 11l9 4-9 4z"/><path d="M7 13l9 4M10 12l9 4"/><path d="M12 3v5"/>'
+};
+const ic=k=>`<div class="ic"><svg viewBox="0 0 24 24">${IC[k]}</svg></div>`;
+
+const CATS=[
+  {id:'foam',n:'أطقم فوم',i:'foam',d:'أطقم فوم بولي يوريثان للعزل الحراري والمائي للأسطح والخزانات.'},
+  {id:'epoxy',n:'إيبوكسي',i:'epoxy',d:'إيبوكسي للأرضيات والحقن واللصق الإنشائي ومعالجة الشروخ.'},
+  {id:'cement',n:'عزل إسمنتي',i:'cement',d:'طلاءات عزل إسمنتية مرنة للحمامات والخزانات والأساسات.'},
+  {id:'patch',n:'تعشيشيات ناعم وخشن',i:'patch',d:'مونة ترميم ومعالجة التعشيش في الخرسانة بدرجات ناعمة وخشنة.'},
+  {id:'rubber',n:'مواد مطاطية',i:'rubber',d:'طلاءات مطاطية مرنة وعاكسة لحماية الأسطح والفوم من الشمس والمياه.'},
+  {id:'roll',n:'رولات عزل',i:'roll',d:'لفائف عزل مائي بيتومينية للأسطح والأساسات والمساحات الكبيرة.'},
+  {id:'board',n:'ألواح بوليسترين حراري',i:'board',d:'ألواح عزل حراري خفيفة للأسطح والجدران بسماكات مختلفة.'},
+  {id:'acc',n:'إكسسوارات الشغل',i:'tools',d:'مانعات تسرب، برايمر، شبك، رولات دهان، مسدسات وكل أدوات التطبيق.'}
+];
+
+const PRODS=[
+  {c:'rubber',a:'bucket',k:'#1fa9e1',n:'ROOF CHEM-800',br:'Builchem',d:'طلاء مطاطي أحادي المكوّن لعزل الأسطح، وطبقة حماية مرنة فوق الفوم. عبوة 20 كجم.',hot:1},
+  {c:'cement',a:'sack',k:'#ffb020',n:'POLYFLEX',br:'Polybit',d:'طلاء إسمنتي عازل للماء من جزأين معدّل بالأكريليك، مرن ومقاوم للأشعة.'},
+  {c:'rubber',a:'bucket',k:'#2b2f3a',n:'POLYCOAT',br:'Bitumen Emulsion',d:'مستحلب بيتوميني يُطبّق على البارد لعزل الأساسات والجدران المدفونة.'},
+  {c:'foam',a:'foam',k:'#1fa9e1',n:'أطقم فوم بولي يوريثان',br:'PU Foam Kits',d:'طقم من مكوّنين للرش، يعطي طبقة عزل حراري ومائي متصلة بدون فواصل.'},
+  {c:'epoxy',a:'kit',k:'#8b5cf6',n:'أنظمة الإيبوكسي',br:'Sika · Fosroc',d:'إيبوكسي للأرضيات والحقن واللصق الإنشائي. اسأل عن النوع المناسب لاستخدامك.'},
+  {c:'patch',a:'sack',k:'#64748b',n:'تعشيشيات ناعم وخشن',br:'Repair Mortars',d:'مونة جاهزة لإصلاح التعشيش وتكسّر الحواف وإعادة بناء أجزاء الخرسانة.'},
+  {c:'roll',a:'roll',k:'#1fa9e1',n:'رولات العزل البيتومينية',br:'Membranes',d:'لفائف عزل مائي مقواة بالبوليستر للأسطح والأساسات، بسماكات متعددة.'},
+  {c:'board',a:'board',k:'#22c55e',n:'ألواح بوليسترين',br:'Thermal Boards',d:'ألواح عزل حراري خفيفة وسهلة القص، بسماكات حسب احتياج المشروع.'},
+  {c:'acc',a:'tube',k:'#ffb020',n:'مانعات تسرب PU',br:'Fosroc · CMCI · Starfix',d:'سيلانت بولي يوريثان مرن للفواصل: Nitoseal PU40 و Cemtec 30A و Starfix PU-600.'},
+  {c:'acc',a:'bucket',k:'#f5c400',n:'ADHESEAL',br:'Adhelant',d:'مانع تسرب أكريليك قابل للطلاء للفواصل والفجوات والشقوق. صناعة سعودية.'}
+];
+
+const BRANDS=['Builchem','Sika','Fosroc','Mapei','Henkel','Weber','Pattex','Master Builders','Bitumat','Tremco','Polybit','CMCI','Graco','KPI','Resiplast','DCP','DWI','HVBAN','Awazel','Gulf Seal','C.I.C.','Saveto','Adhelant'];
+
+const PROBS=[
+  {t:'تسريب مياه من السطح',i:'rubber',h:'عزل مائي للأسطح',s:'التسريب من السطح غالباً سببه فواصل مفتوحة أو عزل قديم انتهى عمره. نعالج الفواصل أول، وبعدها نحط طبقة عزل متصلة على كامل السطح.',it:['رولات العزل البيتومينية للمساحات الكبيرة','طلاء مطاطي مثل ROOF CHEM-800','مانعات تسرب للفواصل حول المزاريب والخزانات'],c:'مواد مطاطية'},
+  {t:'السطح حار والتكييف ما يلحق',i:'heat',h:'عزل حراري للأسطح',s:'الحرارة تدخل من السطح أكثر من أي مكان. العزل الحراري يقلل الحمل على المكيفات بشكل واضح.',it:['ألواح بوليسترين حراري','أو أطقم فوم بولي يوريثان رش','طلاء مطاطي عاكس لحماية الطبقة من الشمس'],c:'ألواح بوليسترين حراري'},
+  {t:'رطوبة أو تسريب بالحمامات',i:'bath',h:'عزل الحمامات والمطابخ',s:'نعزل الأرضية وأسفل الجدران قبل التبليط، ونهتم بالزوايا ومخارج المواسير.',it:['طلاء إسمنتي مرن مثل POLYFLEX','شبك تقوية للزوايا','مانع تسرب حول المواسير'],c:'عزل إسمنتي'},
+  {t:'تعشيش أو تكسّر بالخرسانة',i:'patch',h:'ترميم الخرسانة',s:'التعشيش يكشف الحديد للرطوبة. ننظف المنطقة، ونرمّم بمونة مناسبة حسب العمق.',it:['تعشيشيات ناعم للطبقات الرقيقة','تعشيشيات خشن للأعماق الكبيرة','برايمر ربط قبل الترميم'],c:'تعشيشيات ناعم وخشن'},
+  {t:'شروخ أو أرضيات تحتاج تقوية',i:'floor',h:'حلول الإيبوكسي',s:'الإيبوكسي يستخدم لحقن الشروخ الإنشائية، واللصق القوي، وأرضيات المستودعات والمواقف.',it:['إيبوكسي حقن للشروخ','إيبوكسي أرضيات','إيبوكسي لصق وتثبيت'],c:'إيبوكسي'},
+  {t:'فواصل حول الشبابيك والأبواب',i:'window',h:'مانعات التسرب (سيلانت)',s:'نختار السيلانت حسب حركة الفاصل، وهل راح ينطلى فوقه أو لا.',it:['أكريليك قابل للطلاء مثل ADHESEAL','بولي يوريثان مرن للفواصل الخارجية','مسدس سيلانت وأدوات التطبيق'],c:'إكسسوارات الشغل'},
+  {t:'عزل الأساسات والخزانات',i:'base',h:'عزل الأساسات والخزانات',s:'الأساسات تحتاج عزل يتحمل رطوبة التربة الدائمة. لخزانات مياه الشرب نوفّر المواد المعتمدة لملامسة مياه الشرب.',it:['مستحلب بيتوميني مثل POLYCOAT','رولات العزل البيتومينية','عزل إسمنتي مرن للخزانات'],c:'رولات عزل'}
+];
+
+/* ---------- product art ---------- */
+function art(type,k){
+  const sh='<ellipse cx="100" cy="150" rx="62" ry="8" fill="#000" opacity=".35"/>';
+  const g=`<defs><linearGradient id="m${type}${k.slice(1)}" x1="0" x2="1"><stop offset="0" stop-color="#cfd8e8"/><stop offset=".45" stop-color="#ffffff"/><stop offset="1" stop-color="#aab6cc"/></linearGradient></defs>`;
+  const M=`url(#m${type}${k.slice(1)})`;
+  switch(type){
+    case 'bucket': return `<svg viewBox="0 0 200 165">${g}${sh}
+      <path d="M58 46h84l-8 96q-34 9-68 0z" fill="${M}"/>
+      <path d="M61 74h78l-3 38H64z" fill="${k}"/><path d="M62 82h76" stroke="#fff" stroke-width="1.5" opacity=".5"/>
+      <rect x="74" y="90" width="52" height="5" rx="2.5" fill="#fff" opacity=".85"/><rect x="82" y="99" width="36" height="4" rx="2" fill="#fff" opacity=".55"/>
+      <ellipse cx="100" cy="46" rx="44" ry="9" fill="#e9eef6"/><path d="M56 46v-6h88v6" fill="#d5ddea"/><ellipse cx="100" cy="40" rx="44" ry="9" fill="#f6f8fb"/>
+      <path d="M58 54Q100 4 142 54" fill="none" stroke="#8792a8" stroke-width="3"/></svg>`;
+    case 'sack': return `<svg viewBox="0 0 200 165">${g}${sh}
+      <path d="M56 34q44-8 88 0l6 104q-50 12-100 0z" fill="${M}"/>
+      <path d="M56 34l6-8 6 8 6-8 6 8 6-8 6 8 6-8 6 8 6-8 6 8 6-8 6 8 6-8 6 8" fill="none" stroke="#b9c3d6" stroke-width="2"/>
+      <path d="M60 64h80l3 52H57z" fill="${k}"/><rect x="70" y="78" width="60" height="7" rx="3" fill="#fff" opacity=".9"/><rect x="78" y="91" width="44" height="4" rx="2" fill="#fff" opacity=".6"/>
+      <path d="M100 30v108" stroke="#fff" stroke-width="2" opacity=".25"/></svg>`;
+    case 'tube': return `<svg viewBox="0 0 200 165">${sh}
+      ${[0,1,2].map(j=>{const x=48+j*38,c=[k,'#c9d2e2','#1fa9e1'][j];return `<g transform="rotate(${-8+j*8} ${x+14} 90)"><rect x="${x}" y="22" width="28" height="122" rx="14" fill="#cfd8e6"/><rect x="${x}" y="22" width="9" height="122" rx="4.5" fill="#fff" opacity=".6"/><rect x="${x}" y="58" width="28" height="56" fill="${c}"/><path d="M${x+8} 22l6-10 6 10M${x+8} 144l6 10 6-10" fill="#9aa6bb"/></g>`}).join('')}</svg>`;
+    case 'roll': return `<svg viewBox="0 0 200 165">${sh}
+      <path d="M40 132 160 132 186 150 66 150z" fill="#1d2230"/><path d="M40 132h120" stroke="${k}" stroke-width="2"/>
+      <rect x="44" y="64" width="104" height="68" fill="#262c3b"/><rect x="44" y="64" width="104" height="10" fill="#3a4257"/>
+      <rect x="74" y="64" width="18" height="68" fill="${k}" opacity=".85"/>
+      <ellipse cx="148" cy="98" rx="20" ry="34" fill="#1b2030"/><ellipse cx="148" cy="98" rx="14" ry="25" fill="none" stroke="#3a4257" stroke-width="3"/><ellipse cx="148" cy="98" rx="6" ry="11" fill="#0d1018"/>
+      <ellipse cx="44" cy="98" rx="20" ry="34" fill="#20263a"/></svg>`;
+    case 'board': return `<svg viewBox="0 0 200 165">${sh}
+      ${[0,1,2,3].map(j=>{const y=118-j*24;return `<g><path d="M30 ${y}l70-30 70 30-70 30z" fill="#f6f8fb"/><path d="M30 ${y}v14l70 30v-14z" fill="#d6dee9"/><path d="M170 ${y}v14l-70 30v-14z" fill="#c1ccdb"/><path d="M30 ${y+7}l70 30 70-30" fill="none" stroke="${k}" stroke-width="2" opacity=".8"/></g>`}).reverse().join('')}</svg>`;
+    case 'kit': return `<svg viewBox="0 0 200 165">${g}${sh}
+      <rect x="40" y="48" width="78" height="92" rx="6" fill="${M}"/><ellipse cx="79" cy="48" rx="39" ry="8" fill="#e8edf5"/><rect x="40" y="76" width="78" height="36" fill="${k}"/><rect x="52" y="88" width="54" height="6" rx="3" fill="#fff" opacity=".85"/>
+      <text x="79" y="132" text-anchor="middle" font-family="Cairo" font-weight="900" font-size="14" fill="#5b6782">A</text>
+      <rect x="112" y="84" width="50" height="58" rx="5" fill="${M}"/><ellipse cx="137" cy="84" rx="25" ry="6" fill="#e8edf5"/><rect x="112" y="100" width="50" height="22" fill="#2b2f3a"/><rect x="120" y="108" width="34" height="5" rx="2.5" fill="#fff" opacity=".8"/>
+      <text x="137" y="136" text-anchor="middle" font-family="Cairo" font-weight="900" font-size="12" fill="#5b6782">B</text></svg>`;
+    case 'foam': return `<svg viewBox="0 0 200 165">${sh}
+      ${[[44,k],[104,'#5b6578']].map(([x,c])=>`<g><rect x="${x}" y="40" width="54" height="102" rx="8" fill="${c}"/><rect x="${x}" y="40" width="14" height="102" rx="6" fill="#fff" opacity=".22"/><ellipse cx="${x+27}" cy="40" rx="27" ry="7" fill="#dfe6f0"/><path d="M${x} 66h54M${x} 116h54" stroke="#000" stroke-opacity=".2" stroke-width="3"/></g>`).join('')}
+      <path d="M71 34q30-26 60 0" fill="none" stroke="#9aa6bb" stroke-width="3"/>
+      <text x="71" y="98" text-anchor="middle" font-family="Cairo" font-weight="900" font-size="18" fill="#fff">A</text><text x="131" y="98" text-anchor="middle" font-family="Cairo" font-weight="900" font-size="18" fill="#fff">B</text></svg>`;
+  }
+}
+
+/* ---------- mascot: مُعين ---------- */
+let mzN=0;
+function mascot(wave){const u='mz'+(mzN++);
+return `<svg class="mz" viewBox="0 0 120 120" aria-hidden="true"><defs><clipPath id="${u}c"><circle cx="60" cy="60" r="60"/></clipPath><linearGradient id="${u}g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3cc0f2"/><stop offset="1" stop-color="#2156d9"/></linearGradient></defs>
+<g clip-path="url(#${u}c)"><rect width="120" height="120" fill="url(#${u}g)"/><circle cx="60" cy="56" r="44" fill="#fff" opacity=".09"/>
+<path d="M18 122Q20 88 60 84Q100 88 102 122Z" fill="#132447"/>
+<path d="M27 122Q29 93 50 87L56 122Z" fill="#ffb020"/><path d="M93 122Q91 93 70 87L64 122Z" fill="#ffb020"/>
+<path d="M31 106l22-2M89 106l-22-2" stroke="#fff" stroke-width="3.2" opacity=".85"/>
+<path d="M52 86l8 7 8-7" fill="none" stroke="#fff" stroke-width="2" opacity=".35"/>
+<rect x="52" y="73" width="16" height="13" rx="5" fill="#e3ab80"/>
+<circle cx="38.5" cy="61" r="5" fill="#e8b48a"/><circle cx="81.5" cy="61" r="5" fill="#e8b48a"/>
+<ellipse cx="60" cy="59" rx="21.5" ry="23" fill="#f3c9a1"/>
+<path d="M47 76q13 9 26 0q-2 9-13 9t-13-9z" fill="#4a3426" opacity=".85"/>
+<path d="M35 50Q35 22 60 22Q85 22 85 50Z" fill="#ffb020"/><path d="M60 22v26" stroke="#ffd27a" stroke-width="5"/>
+<rect x="30" y="46" width="60" height="8" rx="4" fill="#ff9500"/>
+<path d="M60 31l7 3.5-7 3.5-7-3.5z" fill="#1fa9e1"/><path d="M53 37l7 3.5 7-3.5" fill="none" stroke="#1fa9e1" stroke-width="1.6"/>
+<path d="M47.5 57.5q4.5-3 9 0M63.5 57.5q4.5-3 9 0" stroke="#4a3426" stroke-width="2" fill="none" stroke-linecap="round"/>
+<g class="blink"><ellipse cx="52" cy="63" rx="2.9" ry="3.5" fill="#1b2235"/><ellipse cx="68" cy="63" rx="2.9" ry="3.5" fill="#1b2235"/></g>
+<circle cx="53" cy="62" r=".9" fill="#fff"/><circle cx="69" cy="62" r=".9" fill="#fff"/>
+<circle cx="46" cy="70" r="3.2" fill="#f08a7a" opacity=".45"/><circle cx="74" cy="70" r="3.2" fill="#f08a7a" opacity=".45"/>
+<path d="M53 71.5q7 6.5 14 0" stroke="#7a3b2a" stroke-width="2.3" fill="#fff" stroke-linecap="round"/>
+</g>${wave?`<g class="wave"><path d="M96 108L108 84" stroke="#132447" stroke-width="9" stroke-linecap="round"/><circle cx="109" cy="79" r="8" fill="#f3c9a1"/><path d="M104 73l2-5M109 71l1-6M114 73l1-5" stroke="#f3c9a1" stroke-width="3.4" stroke-linecap="round"/></g>`:''}</svg>`}
+document.querySelectorAll('.mz-slot').forEach(el=>el.outerHTML=mascot(+el.dataset.wave));
+
+/* ---------- render ---------- */
+function bindWa(r){(r||document).querySelectorAll('.wa').forEach(a=>{a.href=waUrl(a.dataset.m);a.target='_blank';a.rel='noopener'})}
+
+$('#catGrid').innerHTML=CATS.map((c,i)=>`<div class="cat rv ${'d'+(i%4)}"><span class="no">0${i+1}</span>${ic(c.i)}<h3>${c.n}</h3><p>${c.d}</p><a class="wa" href="#" data-m="السلام عليكم، أرغب بالاستفسار عن قسم: ${c.n}">استفسر الآن ←</a></div>`).join('');
+
+$('#track').innerHTML=[...BRANDS,...BRANDS].map(b=>`<span>${b}</span>`).join('');
+
+const used=CATS.filter(c=>PRODS.some(p=>p.c===c.id));
+$('#filters').innerHTML=[{id:'all',n:'الكل'},...used].map((c,i)=>`<button class="chip${i?'':' on'}" data-f="${c.id}">${c.n}</button>`).join('');
+function renderP(f){
+  $('#prods').innerHTML=PRODS.filter(p=>f==='all'||p.c===f).map(p=>{const cn=CATS.find(c=>c.id===p.c).n;
+    return `<article class="prod"><div class="art">${p.hot?'<span class="badge">الأكثر طلباً</span>':''}${art(p.a,p.k)}</div><div class="b"><div class="m"><span class="c">${cn}</span><span class="br">${p.br}</span></div><h3>${p.n}</h3><p>${p.d}</p><a class="btn btn-wa wa" href="#" data-m="السلام عليكم، أرغب بمعرفة سعر وتوفر: ${p.n} (${p.br}). الكمية: "><svg><use href="#wa"/></svg>اطلب السعر</a></div></article>`}).join('');
+  bindWa($('#prods'));
+}
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;$$('#filters .chip').forEach(x=>x.classList.toggle('on',x===b));renderP(b.dataset.f)});
+
+$('#probs').innerHTML=PROBS.map((p,i)=>`<button class="prob${i?'':' on'}" data-i="${i}">${ic(p.i)}<span>${p.t}</span></button>`).join('');
+function showP(i){const p=PROBS[i];
+  $$('#probs .prob').forEach((b,j)=>b.classList.toggle('on',j===i));
+  $('#ans').innerHTML=`<div class="who">${mascot(0)}<div><b>مُعين</b><span>مساعد TWM</span></div></div>
+  <div class="say">${p.s}</div><h3>${p.h}</h3><ul>${p.it.map(x=>`<li>${x}</li>`).join('')}</ul>
+  <a class="btn btn-amber wa" href="#" data-m="السلام عليكم، عندي: ${p.t}. أحتاج اقتراح المواد المناسبة مع السعر. المساحة التقريبية: ">أرسل حالتك للمعرض</a>
+  <p class="hint">الاقتراحات للتوضيح العام. نحدد المنتج والكمية بعد معرفة تفاصيل موقعك، ويفضّل ترسل صور للمكان في المحادثة.</p>`;
+  bindWa($('#ans'));
+}
+$('#probs').addEventListener('click',e=>{const b=e.target.closest('.prob');if(b){showP(+b.dataset.i);if(innerWidth<1020)$('#ans').scrollIntoView({behavior:'smooth',block:'start'})}});
+
+/* quote */
+$('#qc').innerHTML=CATS.map(c=>`<option>${c.n}</option>`).join('')+'<option>أكثر من قسم</option>';
+let last='';
+$('#qf').addEventListener('submit',e=>{e.preventDefault();const v=id=>$('#'+id).value.trim();
+  if(!v('qn')||!v('qd')){$('#qe').classList.add('show');return}$('#qe').classList.remove('show');
+  last=['السلام عليكم، طلب عرض سعر من الموقع:','• الاسم: '+v('qn'),v('qp')?'• الجوال: '+v('qp'):'','• نوع العميل: '+$('#qt input:checked').value,'• القسم: '+v('qc'),v('qa')?'• المساحة التقريبية: '+v('qa')+' م²':'','• التفاصيل: '+v('qd')].filter(Boolean).join('\n');
+  $('#qo').href=waUrl(last);$('#qr').classList.add('show');$('#qr').scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+$('#qy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(last);e.target.textContent='تم النسخ ✔'}catch(_){e.target.textContent='تعذّر النسخ'}});
+
+/* hours */
+const DAYS=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const HRS={0:[[6,22]],1:[[6,22]],2:[[6,22]],3:[[6,22]],4:[[6.5,22]],5:[[6,8],[16,18]],6:[[6,22]]};
+const fmt=h=>{const H=Math.floor(h),M=Math.round((h-H)*60);return (((H+11)%12)+1)+(M?':'+String(M).padStart(2,'0'):'')+' '+(H<12?'ص':'م')};
+const ksa=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Riyadh'})),td=ksa.getDay(),now=ksa.getHours()+ksa.getMinutes()/60;
+$('#hours').innerHTML=[6,0,1,2,3,4,5].map(d=>`<tr class="${d===td?'today':''}"><td>${DAYS[d]}${d===td?' (اليوم)':''}</td><td>${HRS[d].map(r=>fmt(r[0])+' – '+fmt(r[1])).join(' ، ')}</td></tr>`).join('');
+const op=HRS[td].find(r=>now>=r[0]&&now<r[1]);
+if(op){$('#dot').classList.add('open');$('#st').textContent='مفتوح الآن · يغلق '+fmt(op[1])}
+else{const nx=HRS[td].find(r=>now<r[0]);$('#dot').classList.add('closed');$('#st').textContent='مغلق الآن · '+(nx?'يفتح '+fmt(nx[0]):'يفتح غداً '+fmt(HRS[(td+1)%7][0][0]))}
+$('#yr').textContent=ksa.getFullYear();
+
+/* reveal + counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,to=+el.dataset.to,dec=+el.dataset.dec||0,t0=performance.now();
+  (function f(t){const k=Math.min(1,(t-t0)/1400),v=to*(1-Math.pow(1-k,3));el.textContent=v.toFixed(dec);if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
+$$('.cnt').forEach(el=>co.observe(el));
+
+/* nav */
+$('#burger').addEventListener('click',()=>$('#nav').classList.toggle('open'));
+$('#nav').addEventListener('click',e=>{if(e.target.tagName==='A')$('#nav').classList.remove('open')});
+
+/* ---------- assistant ---------- */
+const SAY={
+  hero:'حيّاك الله! أنا مُعين 👷 محتار وش تختار؟ قلّي مشكلتك وأدلّك على العازل المناسب.',
+  cats:'عندنا كل اللي يحتاجه موقعك، من أطقم الفوم إلى الإكسسوارات. أي قسم تبيه؟',
+  partners:'Builchem و Sika و Fosroc من أقوى الشركات اللي نشتغل معها.',
+  products:'الأسعار تختلف حسب الكمية. اضغط "اطلب السعر" ويرد عليك فريق المعرض مباشرة.',
+  why:'تبي أحد يدلّك؟ اضغط عليّ وأساعدك تختار.',
+  guide:'اختر المشكلة اللي عندك، وأقولك وش الحل المناسب لها.',
+  quote:'عبّي الطلب وتوصلني الرسالة مباشرة على الواتساب.',
+  reviews:'رضا عملائنا أهم شي عندنا 🙏',
+  visit:'نتشرف بزيارتك في المعرض على طريق الملك فهد.'
+};
+const bub=$('#bub'),bt=$('#bt'),panel=$('#panel');let seen=new Set(),hideT,closed=false,cur='';
+function say(k){if(closed||panel.classList.contains('show')||seen.has(k)||!SAY[k])return;seen.add(k);cur=k;bt.textContent=SAY[k];bub.classList.add('show');clearTimeout(hideT);hideT=setTimeout(()=>bub.classList.remove('show'),7000)}
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setTimeout(()=>say(e.target.dataset.say),600)}),{threshold:.45});
+setTimeout(()=>{$$("[data-say]").forEach(s=>so.observe(s))},3200);
+$('#bx').addEventListener('click',e=>{e.stopPropagation();bub.classList.remove('show');closed=true});
+bub.addEventListener('click',()=>openA());
+function openA(){bub.classList.remove('show');panel.classList.add('show');$('#n1').style.display='none'}
+$('#av').addEventListener('click',()=>{if(panel.classList.contains('show'))panel.classList.remove('show');else openA()});
+$$('[data-open-asst]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();openA()}));
+panel.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){panel.classList.remove('show');document.querySelector(b.dataset.go).scrollIntoView({behavior:'smooth'})}});
+document.addEventListener('click',e=>{if(!$('#asst').contains(e.target))panel.classList.remove('show')});
+
+renderP('all');showP(0);bindWa();
+</script>
+</body>
+</html>
